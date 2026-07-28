@@ -2115,4 +2115,10 @@ print(data["users"][27]["bank"]["currency"])
 print(data["users"][27]["company"]["name"])
 
 
+a = 15
+b = 20
+print (a+b)
+
+
+
 
